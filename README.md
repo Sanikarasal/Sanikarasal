@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sanika Rasal 👋
 
-<!--
-**Sanikarasal/Sanikarasal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science and Engineering student.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Add current learning topics]
+
+## Skills
+
+Python · Flask · SQLite · SQL · C · HTML · CSS · Git · GitHub
+
+## Featured projects
+
+- CafeBot
+- Home Tax Reminder System
+
+## Certifications
+
+- SQL Basic
+- DBMS
+- Python Fundamentals — Parts 1 and 2
+
+## Contact
+
+- LinkedIn: [Add LinkedIn URL]
+- Email: [Add preferred contact email]
